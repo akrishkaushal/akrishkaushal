@@ -14,7 +14,7 @@ I plan to compare fixed and adaptive assistance in simulation, then on a bench r
 
 One test will deliberately interrupt the muscle signal (sEMG). The controller should fall back to angle and torque feedback without increasing assistance just because the signal disappeared.
 
-### Differential-drive mobile robot · Arduino and C++
+### [Differential-drive AGV](https://github.com/akrishkaushal/AGV-CODE) · Arduino and C++
 
 I’ve worked on wheel-speed control and odometry for a two-wheel robot. The Arduino converts linear and angular velocity commands into separate wheel targets. Each wheel has its own PID loop, and encoder readings feed a position and heading estimate.
 
